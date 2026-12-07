@@ -28,7 +28,7 @@ def setup():
     GPIO.add_event_detect(BtnPin, GPIO.BOTH, callback=detect, bouncetime=200)
 
 # Set OpenAI Key
-openai.api_key = "your-api-key-here"
+"""openai.api_key = your-api-key-here"""
 
 # Define image filename
 image_path = 'captured_image.jpg'
